@@ -12,7 +12,7 @@ A standalone Android audio player prototype. This project is intentionally separ
 **Not yet implemented:** FFmpeg integration, specialist decoders, complete codec coverage, gapless playback, ReplayGain, CUE parsing, lyrics, bit-perfect output, and comprehensive device testing. The registry must never claim a codec works until a real decoder is integrated and tested.
 
 ## Build
-Open this folder in Android Studio (JDK 17+ / current Android SDK) and sync Gradle. The GitHub Actions workflow can also build the debug APK after this folder is pushed to a new repository.
+Open this folder in Android Studio (JDK 17+ / Android SDK Platform 35 and Build Tools 35.0.0) and sync Gradle. The GitHub Actions workflow provisions these SDK packages and Gradle 8.9, then builds a debug APK on pushes to `main` or `develop`, or by manual workflow dispatch.
 
 ## Decoder policy
 1. Media3 / Android platform decoders where supported.
